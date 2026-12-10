@@ -1,0 +1,5 @@
+Crystal Pickup Lab companion example
+
+You may use and modify the original code, scenes, and placeholder art in this companion example and distribute them as part of your finished games, including commercial games. Attribution is optional.
+
+This permission applies only to the original companion example. The paid Crystal Pickups assets are not included. Adding your separately purchased models and icons does not change their license. Follow the Commercial Asset License included with the paid pack. It does not allow sharing its original or modified files as standalone downloads or asset packs.
