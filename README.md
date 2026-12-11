@@ -29,3 +29,7 @@ The separate paid pack contains three animated GLBs, matching PNG icons, and a B
 3. Read `_on_body_entered` in `pickup.gd`. It checks the player group, sets `_taken` before emitting `collected(item_id)`, then queues the pickup for deletion. `lab.gd` connects `collected` to `inventory.gd` and assigns the matching icon to that item’s slot.
 
 Read [EXAMPLE-LICENSE.txt](EXAMPLE-LICENSE.txt) before remixing the example.
+
+## Animate a mechanism
+
+Try the [S-01 service switch lab](examples/service-switch) to move a hinged prop forward and backward with Godot’s AnimationPlayer. The free download includes an editable Blender model and a separate Godot 4.5.1 project.
